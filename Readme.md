@@ -1,4 +1,8 @@
 
+### Note:
+
+Just to be clear, this is abandoned. I spent a very long time trying to make this work, but ultimately it wasn't worth it. I've never seen a successful purge mechanism on a bedslinger.
+
 # RPM Reborn
 
 
